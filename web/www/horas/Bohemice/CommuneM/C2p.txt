@@ -1,0 +1,142 @@
+[Officium]
+Společné texty k jednomu Mučedníkovi v době velikonoční
+
+[Versum 1] (rubrica cisterciensis)
+V. Spravedliví žijí navěky, alleluja.
+R. A u Pána je jejich odměna, alleluja.
+
+[Versum 2] (rubrica cisterciensis)
+@:Versum 1
+
+[Versum 3] (rubrica cisterciensis)
+@:Versum 1
+
+[Responsory Breve Tertia] (rubrica cisterciensis)
+R.br. Svatí tvoji, Hospodine, budou ti dobrořečit. Alleluja, alleluja.
+R. Svatí tvoji, Hospodine, budou ti dobrořečit. Alleluja, alleluja.
+V. Slávu tvého království budou hlásat, a o tvé moci mluvit.
+R. Alleluja, alleluja.
+
+[Responsory Breve Sexta] (rubrica cisterciensis)
+R.br. Spravedliví budou jásat před tváří Boží, * Alleluja, alleluja.
+R. Spravedliví budou jásat před tváří Boží, * Alleluja, alleluja.
+V. A těšit se budou v radosti.
+R. Alleluja, alleluja.
+
+[Invit]
+Ať jásají v Hospodinu svatí, * Alleluja.
+
+[Invit] (rubrica cisterciensis)
+@Commune/C1p
+
+[Ant Matutinum] (rubrica cisterciensis)
+Alleluja, * alleluja, Alleluja.;;1
+;;2
+;;4
+;;5
+;;8
+;;10
+Alleluja, * alleluja, Alleluja.;;14
+;;20
+;;23
+;;63
+;;64
+;;91
+Alleluja, * alleluja, Alleluja.;;256;257;258
+
+[Lectio1]
+Z knihy Moudrosti
+!Moudrosti 5:1-4
+1 Tehdy spravedliví stanou ve velké důvěře před těmi, kteří je sužovali, a jejich trápením jen pohrdali.
+2 Až to hříšníci uvidí, zneklidní hrozným strachem a budou bez sebe nad nenadálou spásou spravedlivého.
+3 Navzájem si řeknou plni výčitek a se vzdycháním v úzkosti duše:
+4 „To jsou ti, jimž jsme se kdysi posmívali, stíhali je svou pohanou. Jejich život jsme pokládali za bláznovství a jejich konec za bezectný.
+
+[Lectio2]
+!Moudrosti 5:5-7;14
+5 Jak byl připočítán k Božím synům, se svatými sdílí jejich osud!
+6 To my jsme zbloudili z cesty pravdy, světlo spravedlnosti nám nesvítilo a nevzešlo nám slunce.
+7 Unavili jsme se na stezkách nepravosti a zhouby, procházeli jsme neschůdnými pouštěmi a nepoznali cestu Páně.
+14 Takové věci budou říkat v podsvětí ti, kteří zhřešili.
+
+[Lectio3]
+!Moudrosti 5:16-17
+16 Spravedliví však žijí navěky, jejich odměna je u Pána a Nejvyšší o ně pečuje. 
+17 Proto obdrží velkolepé království a nádhernou korunu z ruky Pána, který je bude chránit pravicí a ramenem je zaštítí.
+
+[Lectio4]
+!Moudrosti 5:18-21
+18 Za zbraň si vezme svou horlivost a k pokoření nepřátel vyzbrojí tvorstvo.
+19 Jako krunýř si obleče spravedlnost a nasadí si jako přílbu soud bez přetvářky.
+20 Jako štít uchopí nepřemožitelnou svatost.
+21 Jak oštěp naostří neúprosný hněv, svět s ním půjde do boje proti pošetilcům.
+
+[Lectio6]
+@Commune/C2p:Lectio5:s/Éadem .*//s
+(sed rubrica cisterciensis)
+@Commune/C2p:Lectio5 in 2 loco:s/Neporazitelnou .*//
+
+[Lectio7] (rubrica cisterciensis)
+@Commune/C2p:Lectio5 in 2 loco:s/.*Neporazitelnou /Neporazitelnou / s/$/~/
+@Commune/C2p:Lectio6 in 2 loco:s/Drahocenná je tato.*//
+
+[Lectio8]
+@Commune/C2p:Lectio6
+(sed rubrica cisterciensis)
+@Commune/C2p:Lectio6 in 2 loco:s/.*Drahocenná je tato/Drahocenná je tato/
+
+[Lectio10]
+@Commune/C2p:Lectio8:s/Avšak když .*//s
+
+[Lectio11]
+@Commune/C2p:Lectio8:s/.* Avšak když /Avšak když /s s/$/~/
+@Commune/C2p:Lectio9:s/Jsou ale snad .*//s
+(sed rubrica cisterciensis)
+@Commune/C2p:Lectio9:s/Kristus je.*//s
+
+[Responsory11]
+R. Zazářili spravedliví jako lilium:
+* A jako růže v Jerichu pokvetou před Pánem, alleluja.
+V. Spravedliví však budou žít navěky, a u Hospodina je jejich odplata.
+R. A jako růže v Jerichu pokvetou před Pánem, alleluja.
+
+[Lectio12]
+@Commune/C2p:Lectio9:s/.* Jsou ale snad /Jsou ale snad /s
+(sed rubrica cisterciensis)
+@Commune/C2p:Lectio9:s/.* Kristus je/Kristus je/s
+
+[Responsory7] (rubrica cisterciensis)
+R. Duše spravedlivých jsou v Božích rukou,
+* A nedotknou se jich útrapy smrti, alleluja, alleluja. 
+V. V očích nemoudrých se zdá, jako by umírali, oni však jsou v pokoji.
+R. A nedotknou se jich útrapy smrti, alleluja, alleluja.
+
+[Responsory8] (rubrica cisterciensis)
+@CommuneM/C1p:Responsory9
+
+[Responsory12_]
+R. Radujte se, spravedliví, v Hospodinu, alleluja:
+* Upřímným náleží chvála, alleluja, alleluja.
+V. Zpívejte mu novou píseň; povznášejte hlasy v dobrých chvalozpěvech.
+R. Upřímným náleží chvála, alleluja, alleluja.
+
+[Responsory12Cist]
+R. Vyprali si své oděvy,
+* A do běla si je vyprali v krvi Beránkově, Alleluja, alleluja, alleluja.
+V. Tito jsou, kdo přišli z velikého soužení, a vyprali si své oděvy:
+R. A do běla si je vyprali v krvi Beránkově, Alleluja, alleluja, alleluja.
+
+[Lectio9 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/A co vám .*//s
+
+[Lectio10 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/.* A co vám /A co vám /s 
+
+[Lectio10 in 4 loco] (rubrica cisterciensis)
+@Commune/C2:Lectio7 in 4 loco:s/.* A co vám /A co vám /s s/$/~/
+@Commune/C2:Lectio8 in 4 loco:s/Proto přikázal.*//
+
+[Lectio11 in 4 loco]
+@Commune/C2:Lectio8 in 4 loco
+(sed rubrica cisterciensis)
+@Commune/C2:Lectio8 in 4 loco:s/.*Proto přikázal/Proto přikázal/

@@ -1,0 +1,37 @@
+[Officium]
+S. Silvestri Papae et Conf.
+
+
+Silvestro
+
+[Commemoratio Oratio]
+!Per l'Ottava del Natale.
+@Sancti/12-25m3:Oratio
+
+[Lectio]
+@Commune/C4a
+
+[Graduale]
+!Eccli 44:16
+Ecco il grande pontefice, che nella sua vita piacque a Dio.
+!Eccli 44:20
+V. Non si trovò alcuno simile a lui nell'osservare la legge dell'Eccelso. Alleluia, alleluia.
+!Ps 88:21
+V. Ho trovato Davide, mio servo; l'ho unto col mio sacro olio. Alleluia.
+
+[GradualeP]
+@Commue/C4
+
+[Evangelium]
+@Commune/C5
+
+[Offertorium]
+@Commune/C4
+
+[Commemoratio Secreta]
+!Per l'Ottava del Natale.
+@Sancti/12-25m3:Secreta
+
+[Commemoratio Postcommunio]
+!Per l'Ottava del Natale.
+@Sancti/12-25m3:Postcommunio

@@ -1,0 +1,9 @@
+[Officium]
+Śś. Tryfona, Respicjusza i Nimfy Męczenników
+
+[Name]
+Tryfona, Respicjusza i Nimfy
+
+[Oratio]
+Daj nam, Panie, zawsze tak obchodzić uroczystość świętych Twoich Męczenników Tryfona, Respicjusza i Nimfy, abyśmy za ich wstawiennictwem doznali Twojej dobroczynnej opieki.
+$Per Dominum

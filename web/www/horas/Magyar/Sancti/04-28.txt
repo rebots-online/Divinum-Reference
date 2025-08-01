@@ -1,0 +1,11 @@
+[Officium]
+S. Pauli a Cruce Confessoris
+
+[Lectio7]
+@Commune/C1a:Lectio7
+
+[Lectio8]
+@Commune/C1a:Lectio8
+
+[Lectio9]
+@Commune/C1a:Lectio9

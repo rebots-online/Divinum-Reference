@@ -1,0 +1,5 @@
+[Rule]
+vide C4D;
+(sed rubrica tridentina)
+vide C4a;
+Gloria

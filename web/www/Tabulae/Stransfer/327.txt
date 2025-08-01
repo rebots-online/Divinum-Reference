@@ -1,0 +1,2 @@
+#= sunday letter: b, rule number:  6, next: 2157, prev: 1932
+

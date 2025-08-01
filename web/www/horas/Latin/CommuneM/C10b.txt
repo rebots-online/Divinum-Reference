@@ -1,0 +1,37 @@
+@CommuneM/C10
+
+[Ant 1] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant 3
+
+[Oratio] 
+@Sancti/01-01
+
+[Responsory1] (rubrica cisterciensis)
+@Commune/C11:Responsory1
+
+[Responsory2] (rubrica cisterciensis)
+R. Beáta es, Virgo María, quæ ómnium portásti Creatórem:
+* Genuísti qui te fecit, et in ætérnum pérmanes Virgo.
+@Psalterium/Common/Prayers:Ave Maria Parvum:1
+R. Genuísti qui te fecit, et in ætérnum pérmanes Virgo.
+
+[Responsory3] (rubrica cisterciensis)
+@Commune/C11:Responsory7
+
+[Ant Laudes] (rubrica tridentina nisi rubrica cisterciensis)
+@Sancti/01-01:Ant Vespera:s/;;.*//g
+
+[Ant 2] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant 2
+
+[Ant Prima] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant Vespera:1
+
+[Ant Tertia] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant Vespera:2
+
+[Ant Sexta] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant Vespera:3
+
+[Ant Nona] (nisi rubrica cisterciensis)
+@Sancti/01-01:Ant Vespera:5

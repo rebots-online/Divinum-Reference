@@ -1,0 +1,10 @@
+[Officium]
+S. Roberti Abbatis
+
+[Rank]
+;;Duplex;;3;;vide C5b
+(sed rubrica 1930)
+;;Simplex;;1.1;;vide C5b
+
+[Name]
+Robérti

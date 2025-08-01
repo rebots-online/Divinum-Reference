@@ -1,0 +1,8 @@
+[Officium]
+Feria Secunda infra Hebdomadam I post Octavam Pentecostes
+
+[Rule]
+Oratio Dominica
+no Gloria
+no Credo
+Suffr=Sanctorum;Maria3,Ecclesiae,Papa;;
